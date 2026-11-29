@@ -4,96 +4,218 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Proyecto Final de Hit Hag</title>
+    <title>CodeQuiz | Proyecto Final ADSO</title>
+
     <style>
-        body {
+        * {
             margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
             font-family: Arial, sans-serif;
-            background: #f3f8f3;
+            background: #f4f8f5;
             color: #263b2b;
+            line-height: 1.6;
         }
 
         header {
-            background: #176b45;
+            background: linear-gradient(135deg, #104d34, #238653);
             color: white;
             text-align: center;
-            padding: 55px 20px;
+            padding: 75px 20px;
+        }
+
+        header h1 {
+            font-size: 48px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 19px;
         }
 
         nav {
-            background: #104d34;
-            padding: 15px;
+            background: #103d2b;
+            padding: 16px;
             text-align: center;
         }
 
         nav a {
             color: white;
             text-decoration: none;
-            margin: 12px;
+            margin: 0 15px;
+            font-weight: bold;
         }
 
-        section {
-            max-width: 900px;
-            margin: 30px auto;
-            padding: 25px;
+        nav a:hover {
+            color: #a8e6bd;
+        }
+
+        .contenedor {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        .seccion {
             background: white;
-            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 25px;
+            border-radius: 14px;
+            box-shadow: 0 3px 12px #00000010;
         }
 
         h2 {
             color: #176b45;
+            margin-bottom: 15px;
+        }
+
+        .tarjetas {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 18px;
+            margin-top: 20px;
+        }
+
+        .tarjeta {
+            background: #eaf5ed;
+            padding: 22px;
+            border-radius: 12px;
+            border-left: 5px solid #238653;
+        }
+
+        .tarjeta h3 {
+            color: #176b45;
+            margin-bottom: 10px;
         }
 
         footer {
-            background: #104d34;
+            background: #103d2b;
             color: white;
             text-align: center;
-            padding: 20px;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 34px;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 5px;
+            }
         }
     </style>
 </head>
+
 <body>
 
     <header>
-        <h1>Proyecto Final de Hit Hag</h1>
-        <p>Proyecto académico de Análisis y Desarrollo de Software</p>
+        <h1>CodeQuiz</h1>
+        <p>Aprende programación jugando</p>
+        <p>Proyecto Final de Análisis y Desarrollo de Software</p>
     </header>
 
     <nav>
         <a href="#inicio">Inicio</a>
+        <a href="#problema">Problema</a>
         <a href="#objetivos">Objetivos</a>
-        <a href="#descripcion">Descripción</a>
+        <a href="#funciones">Funcionalidades</a>
         <a href="#tecnologias">Tecnologías</a>
     </nav>
 
-    <section id="inicio">
-        <h2>Bienvenidos</h2>
-        <p>En este espacio presentamos nuestro proyecto final de ADSO,
-        sus características, objetivos y avances.</p>
-    </section>
+    <main class="contenedor">
 
-    <section id="objetivos">
-        <h2>Objetivos</h2>
-        <p>Presentar una propuesta de software, organizar sus etapas
-        de desarrollo y aplicar los conocimientos adquiridos durante
-        nuestra formación.</p>
-    </section>
+        <section class="seccion" id="inicio">
+            <h2>Bienvenidos a CodeQuiz</h2>
+            <p>
+                CodeQuiz es una propuesta de aplicación web educativa
+                diseñada para fortalecer los conocimientos de programación
+                mediante cuestionarios interactivos y actividades de aprendizaje.
+            </p>
+        </section>
 
-    <section id="descripcion">
-        <h2>Descripción del proyecto</h2>
-        <p>En esta sección se explicará la idea principal del proyecto,
-        la necesidad que busca solucionar y las funcionalidades que
-        se desarrollarán.</p>
-    </section>
+        <section class="seccion" id="problema">
+            <h2>Problema que buscamos solucionar</h2>
+            <p>
+                Aprender programación puede resultar difícil cuando no se
+                cuenta con herramientas prácticas para evaluar los conocimientos.
+                CodeQuiz busca ofrecer un espacio donde los estudiantes puedan
+                practicar, responder preguntas y conocer sus resultados.
+            </p>
+        </section>
 
-    <section id="tecnologias">
-        <h2>Tecnologías</h2>
-        <p>HTML, CSS, JavaScript y GitHub.</p>
-    </section>
+        <section class="seccion" id="objetivos">
+            <h2>Objetivo general</h2>
+            <p>
+                Desarrollar una aplicación web interactiva que permita a los
+                estudiantes fortalecer y evaluar sus conocimientos de
+                programación mediante cuestionarios.
+            </p>
+
+            <h2>Objetivos específicos</h2>
+            <ul>
+                <li>Crear cuestionarios sobre conceptos de programación.</li>
+                <li>Organizar preguntas por temas y niveles de dificultad.</li>
+                <li>Evaluar las respuestas automáticamente.</li>
+                <li>Mostrar los resultados obtenidos por cada estudiante.</li>
+            </ul>
+        </section>
+
+        <section class="seccion" id="funciones">
+            <h2>Funcionalidades propuestas</h2>
+
+            <div class="tarjetas">
+                <div class="tarjeta">
+                    <h3>Cuestionarios</h3>
+                    <p>Preguntas de selección múltiple sobre programación.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Temas</h3>
+                    <p>Contenidos de HTML, CSS y JavaScript.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Calificación</h3>
+                    <p>Evaluación automática de las respuestas.</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Resultados</h3>
+                    <p>Consulta de puntuaciones y conocimientos adquiridos.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="seccion" id="tecnologias">
+            <h2>Tecnologías</h2>
+            <p>Para el desarrollo del proyecto se propone utilizar:</p>
+            <ul>
+                <li>HTML: estructura de la aplicación.</li>
+                <li>CSS: diseño y estilos visuales.</li>
+                <li>JavaScript: lógica e interactividad.</li>
+                <li>React: construcción de interfaces.</li>
+                <li>GitHub: control de versiones y publicación.</li>
+            </ul>
+        </section>
+
+        <section class="seccion">
+            <h2>Desarrolladora</h2>
+            <p><strong>Tatiana Vargas Restrepo</strong></p>
+            <p>Estudiante de Análisis y Desarrollo de Software (ADSO).</p>
+        </section>
+
+    </main>
 
     <footer>
-        <p>Proyecto Final ADSO | Tatiana Vargas Restrepo</p>
+        <p>CodeQuiz | Proyecto Final ADSO</p>
+        <p>Aprender, practicar y avanzar en programación.</p>
     </footer>
 
 </body>
 </html>
+
